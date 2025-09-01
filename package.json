@@ -5,9 +5,9 @@
   "main": "src/app.js",
   "type": "module",
   "scripts": {
-    "start": "node src/app.js",
+    "start": "prisma generate && prisma db push && node src/app.js",
     "dev": "nodemon src/app.js",
-    "build": "prisma generate && prisma db push",
+    "build": "prisma generate",
     "postinstall": "prisma generate"
   },
   "dependencies": {
